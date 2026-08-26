@@ -1,0 +1,88 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "title": "Emerald Green",
+  "version": 2,
+  "settings": {
+    "color": {
+            "palette": [
+                {
+                    "color": "#ffffff",
+                    "name": "Base",
+                    "slug": "base"
+                },
+                {
+                    "color": "#F03EA5",
+                    "name": "Primary",
+                    "slug": "primary"
+                },
+                {
+                    "color": "#100F27",
+                    "name": "Secondary",
+                    "slug": "secondary"
+                },
+                {
+                    "color": "#50FAE9",
+                    "name": "Tertiary",
+                    "slug": "tertiary"
+                },
+                {
+                    "color": "#EBAB78",
+                    "name": "Quaternary",
+                    "slug": "quaternary"
+                },
+                {
+                    "color": "#0000000f",
+                    "name": "Section Background",
+                    "slug": "section-bg"
+                },
+                {
+                    "color": "#F9F9F9",
+                    "name": "Text Color",
+                    "slug": "text-color"
+                },
+                {
+                    "color": "#FFFDFD",
+                    "name": "Headings",
+                    "slug": "heading"
+                },
+                {
+                    "color": "#010617",
+                    "name": "Background",
+                    "slug": "background"
+                },
+                {
+                    "color": "#2D2D2D",
+                    "name": "Second Background",
+                    "slug": "second-background"
+                },
+                {
+                    "color":"#828282",
+                    "name": "Border Color",
+                    "slug": "border-color"
+                },
+                {
+                    "color":"#ffffff73",
+                    "name": "Sidebar Shadow Color",
+                    "slug": "sidebar-shadow-color"
+                }
+            ],
+            "gradients":[
+                {
+                "slug": "primary-gradient",
+                "gradient": "linear-gradient(135deg, #50FAE9 5.42%, #F03EA5 65.42%)",
+                "name": "Primary Gradient"
+                },
+                {
+                "slug": "secondary-gradient",
+                "gradient": "linear-gradient(180deg, #50FAE9 0%, #F03EA5 100%)",
+                "name": "Secondary Gradient"
+                },
+                {
+                "slug": "third-gradient",
+                "gradient": "linear-gradient(91.19deg, #F03EA5 0.14%, #50FAE9 100%)",
+                "name": "Third Gradient"
+                }
+            ]
+    }
+  }
+}

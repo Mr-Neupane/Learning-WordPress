@@ -1,0 +1,50 @@
+# WordPress Core
+wp-admin/
+wp-includes/
+wp-activate.php
+wp-blog-header.php
+wp-comments-post.php
+wp-cron.php
+wp-links-opml.php
+wp-load.php
+wp-login.php
+wp-mail.php
+wp-settings.php
+wp-signup.php
+wp-trackback.php
+xmlrpc.php
+index.php
+license.txt
+readme.html
+
+# Config
+wp-config.php
+
+# Default WordPress Themes
+wp-content/themes/twentytwentythree/
+wp-content/themes/twentytwentyfour/
+wp-content/themes/twentytwentyfive/
+
+# Third-party Plugins (install via WP-CLI)
+wp-content/plugins/akismet/
+wp-content/plugins/fluentform/
+wp-content/plugins/seo-by-rank-math/
+wp-content/plugins/wpforms-lite/
+wp-content/plugins/hello.php
+
+# Uploads & Cache
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/wp-cache-config.php
+
+# Debug & Logs
+wp-content/debug.log
+
+# OS Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

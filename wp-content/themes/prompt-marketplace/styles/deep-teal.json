@@ -1,0 +1,88 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "title": "Deep Teal",
+  "version": 2,
+  "settings": {
+    "color": {
+        "palette": [
+            {
+                "color": "#ffffff",
+                "name": "Base",
+                "slug": "base"
+            },
+            {
+                "color": "#3EF0B9",
+                "name": "Primary",
+                "slug": "primary"
+            },
+            {
+                "color": "#28242E",
+                "name": "Secondary",
+                "slug": "secondary"
+            },
+            {
+                "color": "#508CFA",
+                "name": "Tertiary",
+                "slug": "tertiary"
+            },
+            {
+                "color": "#EB78E9",
+                "name": "Quaternary",
+                "slug": "quaternary"
+            },
+            {
+                "color": "#0000000f",
+                "name": "Section Background",
+                "slug": "section-bg"
+            },
+            {
+                "color": "#F9F9F9",
+                "name": "Text Color",
+                "slug": "text-color"
+            },
+            {
+                "color": "#FFFDFD",
+                "name": "Headings",
+                "slug": "heading"
+            },
+            {
+                "color": "#131018",
+                "name": "Background",
+                "slug": "background"
+            },
+            {
+                "color": "#2D2D2D",
+                "name": "Second Background",
+                "slug": "second-background"
+            },
+            {
+                "color":"#828282",
+                "name": "Border Color",
+                "slug": "border-color"
+            },
+            {
+                "color":"#ffffff73",
+                "name": "Sidebar Shadow Color",
+                "slug": "sidebar-shadow-color"
+            }
+        ],
+        "gradients":[
+            {
+            "slug": "primary-gradient",
+            "gradient": "linear-gradient(135deg, #508CFA 5.42%, #3EF0B9 65.42%)",
+            "name": "Primary Gradient"
+            },
+            {
+            "slug": "secondary-gradient",
+            "gradient": "linear-gradient(180deg, #508CFA 0%, #3EF0B9 100%)",
+            "name": "Secondary Gradient"
+            },
+            {
+            "slug": "third-gradient",
+            "gradient": "linear-gradient(91.19deg, #3EF0B9 0.14%, #508CFA 100%)",
+            "name": "Third Gradient"
+            }
+        ]
+    }
+  }
+}
